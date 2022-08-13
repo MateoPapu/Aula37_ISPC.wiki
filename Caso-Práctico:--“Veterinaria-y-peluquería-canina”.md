@@ -2,7 +2,7 @@
 
 2) Se violo la ley 25.326 de PROTECCION DE LOS DATOS PERSONALES, en el ARTICULO 5° se detalla lo que se vulnero (sin consentimiento al publicar), el ARTICULO 9° — (Seguridad de los datos)
 
-3) Realizaría la denuncia desde la página www.Argentina.gob.ar en https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales y también en la página de AFIP, ya que al publicar mis datos personales y/o toda información que se relacione conmigo y puedan identificarte, por ejemplo: DNI, dirección, teléfono, situación crediticia, imagen, no esta bien sin mi consentimiento.
+3) Realizaría la denuncia desde la página https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales y también en la página de AFIP, ya que al publicar mis datos personales o información que se relacione conmigo y puedan identificarte, no esta bien sin mi consentimiento.
 
 4) El responsable principal es el dueño de la veterinaria ya que el tiene bajo su protección nuestros datos, al compartirlo con el programador el dueño está violando la ley 25.326, el programador también es responsable ya que sube esta información sensible a un servidor.  
 
